@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.DS_Store
+
+# data caches
+/data/*.parquet
+!/data/sample_results.parquet
+
+# reports cache
+/reports/*.html
+!/reports/vrp_report.html
+
+.ipynb_checkpoints/
+
